@@ -10,9 +10,7 @@ export const contact = {
   postalCode: '02708',
   city: 'Löbau',
   owner: 'Viet Toan Do',
-  phone: '03585 4525047',
   // Für tel:-Links: ohne Leerzeichen, mit Ländervorwahl statt führender Null.
-  phoneHref: 'tel:+4935854525047',
   mobile: '01523 5838933',
   mobileHref: 'tel:+4915235838933',
   email: 'info@hoian-woksushi.de',

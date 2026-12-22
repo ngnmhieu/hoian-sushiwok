@@ -50,7 +50,7 @@ const schema = {
   ...(isDraft
     ? {}
     : {
-        telephone: contact.phoneHref.replace('tel:', ''),
+        telephone: contact.mobileHref.replace('tel:', ''),
         address: {
           '@type': 'PostalAddress',
           streetAddress: contact.street,

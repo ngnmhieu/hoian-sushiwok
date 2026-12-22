@@ -84,7 +84,7 @@ const darkLink =
         <Button href="#kontakt" variant="ghost">Tisch reservieren</Button>
       </div>
       <p class={`mt-5 text-body text-cream-dim ${rise}`} style="animation-delay:.6s">
-        Reservierung nur telefonisch: <a class={darkLink} href={contact.phoneHref}>{contact.phone}</a> oder <a class={darkLink} href={contact.mobileHref}>{contact.mobile}</a>
+        Reservierung nur telefonisch: <a class={darkLink} href={contact.mobileHref}>{contact.mobile}</a>
       </p>
     </div>
   </section>
@@ -220,15 +220,14 @@ const darkLink =
           <Hours tone="dark" class="mt-4" />
           <h3 class="mt-10 font-display text-title leading-none text-balance">Telefon</h3>
           <p class="mt-4">
-            <a class={darkLink} href={contact.phoneHref}>{contact.phone}</a> /
             <a class={darkLink} href={contact.mobileHref}>{contact.mobile}</a>
           </p>
           <h3 class="mt-10 font-display text-title leading-none text-balance">Reservierung</h3>
           <p class="mt-4 max-w-[46ch]">
-            Reservieren können Sie zurzeit nur telefonisch, unter beiden Nummern.
+            Reservieren können Sie zurzeit nur telefonisch.
           </p>
           <p class="mt-6">
-            <Button href={contact.phoneHref}>Anrufen</Button>
+            <Button href={contact.mobileHref}>Anrufen</Button>
           </p>
         </div>
         <div>
