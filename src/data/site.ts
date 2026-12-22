@@ -23,7 +23,14 @@ export type Hours = { days: string; open: string; schema?: string; note?: string
 
 export const hours: Hours[] = [
   { days: 'Montag – Samstag', open: '10:00 – 20:00', schema: 'Mo-Sa 10:00-20:00' },
-  { days: 'Feiertag & Sonntag', open: 'geschlossen' },
+  { days: 'Sonntag', open: 'geschlossen' },
+  { days: 'Do, 24.12.2026', open: 'geschlossen' },
+  { days: 'Fr, 25.12.2026', open: '10:00 – 20:30' },
+  { days: 'Sa, 26.12.2026', open: '10:00 – 20:30' },
+  { days: 'So, 27.12.2026', open: '10:00 – 20:30' },
+  { days: 'Do, 31.12.2026', open: '10:00 – 20:00' },
+  { days: 'Fr, 01.01.2027', open: '10:00 – 20:00' },
+  { days: 'Sa, 02.01.2027', open: '10:00 – 20:00' },
 ];
 
 // Wird auf der Speisekarte und im Footer als Hinweis angezeigt,
